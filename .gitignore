@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+sast/*-report*.json
+sca/dependency-check-report/
+sca/lib/
+sca/unified-reports/
+gitleaks-report.json
+test_secret.py
