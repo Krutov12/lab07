@@ -22,3 +22,13 @@ lab07
 ├── sast
 └── sca/pom.xml
 ```
+
+## Обвязка
+
+В корне: `LICENSE` (MIT, 2026, Крутов Алексей), `NOTICE`, `SECURITY.md`, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`.
+
+## Проверка
+
+```bash
+test -f vulnerable-app/app_fixed.py && test -f sast/custom-rules.yml
+```
